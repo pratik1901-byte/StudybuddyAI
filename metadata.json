@@ -1,0 +1,5 @@
+{
+  "name": "StudyBuddy AI",
+  "description": "A fun and interactive AI study coach helping students with planning, quizzes, and motivation using the Gemini API.",
+  "requestFramePermissions": []
+}
